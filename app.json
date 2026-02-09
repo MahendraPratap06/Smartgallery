@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Smart Gallery",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/appIcon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/appIcon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.smartgallery"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/AdaptiveAppIcon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.smartgallery"
+    },
+    "web": {
+      "favicon": "./assets/appIcon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9d17aa17-65fe-4e3f-9c64-8582e664001b"
+      }
+    },
+    "owner": "mani5h"
+  }
+}
